@@ -13,6 +13,8 @@ Erin
 
 As a player, I want to be able to deal four new cards when there's no more cards to remove from stacks, so that I can continue to play.
 
+As a programmer, I want program to compare the cards correctly, so that game could progress.
+
 -Alex Z.
 
 As a programmer, I want to be able to determine when the game is won or lost, and to keep a count of the user's win's and losses so that there is a reason to play.
