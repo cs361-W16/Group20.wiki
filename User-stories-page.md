@@ -6,4 +6,4 @@ As a programmer, I want a way to keep track of the cards that have been played s
 Erin
 
 As a player, I want to be able to deal four new cards when there's no more cards to remove from stacks, so that I can continue to play.
-- Alex Z.
+-Alex Z.
