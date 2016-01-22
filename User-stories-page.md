@@ -1,7 +1,7 @@
 As a User, I want to be able to remove cards from the cards in play if possible, so I can continue play
 -DMG
 
-As a user, I want cards so I can play the game
+As a user, I want cards with ranks and suits so I can play the game
 -DMG
 
 As a programmer, I want a deck class that handles my cards so I don't have to handle each individual card manually
